@@ -266,41 +266,31 @@ margin: 60px;
     margin: 0 20px 0 130px;
     justify-items: center;
   }
-  footer{
+  .foot{
     display: flex;
     background-color: black;
     color: white;
     margin:0;
   }
-  footer div{
+  #footer{ 
+    background-color: black;
+    padding-bottom:15px ;
+  }
+  .foot div{
     margin: 30px 20px 0 70px;
   }
   article{
     
     padding: 0 0 0 10px;
   }
+  .footr {
+  color: #fff;
+  text-align: center;
+  padding: 0px 0;
   
- 
-   /* Parent container ko flex wrap aur responsive banao */
-.lastst {
-    display: flex;
-    flex-wrap: wrap;          /* children wrap honge */
-    justify-content: center;  /* center align */
-    gap: 10px;                /* spacing instead of large margin */
-    padding: 20px;            /* optional padding */
-    box-sizing: border-box;
-    background-color: black;
-    color: white;
 }
 
-/* Children spain and button */
-.lastst spain, .lastst button {
-    margin: 0;                /* remove large margin */
-    padding: 10px 20px;       /* reasonable padding */
-    width: 100%;              /* mobile me full width */
-    max-width: 400px;         /* desktop me max width */
-    box-sizing: border-box;   /* prevent overflow */
-}
+ 
 
   /* ====================== RESP[ONSIVE ==================== */
   /* ===== HAMBURGER & MOBILE NAV ===== */
